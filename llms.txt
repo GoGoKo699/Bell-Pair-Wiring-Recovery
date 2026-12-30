@@ -1,0 +1,10 @@
+# Recovering the wiring of Bell pairs
+
+Can two separated laboratories identify all the partners in a shuffled batch? With n pairs of local dimension d and d/n tending to a positive constant c, the best joint success approaches exp(−1/(8c²)). One classical message matches this limit above c = 1/e. Below it even interactive local success vanishes.
+
+README.md — result and reproduction command
+science/results.md — Recovering a uniform permutation
+science/analysis.md — The critical scale
+references/README.md — antecedents and boundaries
+learning/README.md — educational source, worked bridge and 30 milestones
+verification/check.py — finite checks only
