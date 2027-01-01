@@ -8,3 +8,6 @@ science/analysis.md — The critical scale
 references/README.md — antecedents and boundaries
 learning/README.md — educational source, worked bridge and 30 milestones
 verification/check.py — finite checks only
+
+One message is optimal for every finite wiring problem even against arbitrary separable measurements, settling the interactive crossover at d/n near 1/e.
+https://github.com/GoGoKo699/Bell-Pair-Wiring-Recovery/blob/main/science/interactive-limit.md
