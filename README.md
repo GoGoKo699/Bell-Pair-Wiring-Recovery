@@ -6,6 +6,14 @@ The laboratories receive one batch of ideal Bell pairs in a known basis. A unifo
 
 The finite answer depends on the multiplicity of each permutation representation. At n = 4 and d = 2, global success is about 0.51513 and optimal one-way success about 0.45623. At the boundary the dimension ratio alone does not specify the one-way limit.
 
+## Can interaction improve wiring recovery?
+
+One message is optimal for every finite wiring problem even against arbitrary separable measurements, settling the interactive crossover at d/n near 1/e.
+
+[Read the argument](science/interactive-limit.md) · [Check the example](verification/check_interactive_limit.py)
+
+Run `python3 verification/check_interactive_limit.py` from the repository root.
+
 ## Follow the argument
 
 [Model and theorem](science/results.md) · [The critical scale](science/analysis.md) · [Prior work](references/README.md) · [Source bridge and 30 milestones](learning/README.md) · [Reading map](llms.txt)

@@ -38,6 +38,6 @@ Stirling gives $`\log u_n=n\log(ed/n)-\tfrac12\log(2\pi n)+o(1)`$. Above $`1/e`$
 \left(\mathbb E\sqrt{e^Z\min(1,u e^Z)}\right)^2.
 ```
 
-This gives zero at u = 0 and the global value at infinity. At finite positive u the exact interactive optimum is left open. The limiting global failure even above the local threshold reflects the fixed source overlap. Preparing optimized labels before the shuffle would change that constraint.
+This gives zero at u = 0 and the global value at infinity. For finite positive u, the [separable measurement bound](interactive-limit.md) proves that the one-way value is optimal even with interaction. The limiting global failure even above the local threshold reflects the fixed source overlap. Preparing optimized labels before the shuffle would change that constraint.
 
 [Main theorem](results.md) · [Sources](../references/README.md) · [Overview](../README.md)
